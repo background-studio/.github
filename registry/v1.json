@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-26T03:20:45Z",
+  "generatedAt": "2026-12-01T19:07:27Z",
   "plugins": [
     {
       "id": "codex",
@@ -210,12 +210,12 @@
       "icon": "antigravity.png",
       "releases": {
         "stable": {
-          "version": "0.1.2",
-          "tag": "v0.1.2",
-          "assetName": "AntigravityBackgroundStudio-0.1.2-plugin.zip",
-          "downloadUrl": "https://github.com/background-studio/antigravity_desktop_background/releases/download/v0.1.2/AntigravityBackgroundStudio-0.1.2-plugin.zip",
-          "releaseUrl": "https://github.com/background-studio/antigravity_desktop_background/releases/tag/v0.1.2",
-          "sha256": "a860e098da8f98a768f81ea8b94b04d0c2e9624941418a7d1895d45bbbd9f608"
+          "version": "0.1.3",
+          "tag": "v0.1.3",
+          "assetName": "AntigravityBackgroundStudio-0.1.3-plugin.zip",
+          "downloadUrl": "https://github.com/background-studio/antigravity_desktop_background/releases/download/v0.1.3/AntigravityBackgroundStudio-0.1.3-plugin.zip",
+          "releaseUrl": "https://github.com/background-studio/antigravity_desktop_background/releases/tag/v0.1.3",
+          "sha256": "1a5cddbe204d35314e753f5dba07edc59d08993c9a9c91d999c521ab042b5384"
         },
         "prerelease": null
       }
